@@ -97,7 +97,7 @@ def train(X, y, n_hidden=2, learning_rate=0.02, epochs=20000, seed=0):
 start_timer_numpy = time.perf_counter()
 if __name__ == "__main__":
 
-    X = np.linspace(-2, 2, 100000).reshape(-1, 1)  # 15 points from -2 to 2
+    X = np.linspace(-2, 2, 100000).reshape(-1, 1)  # 100000 points from -2 to 2
     y = X ** 2
 
     params = train(X, y)
