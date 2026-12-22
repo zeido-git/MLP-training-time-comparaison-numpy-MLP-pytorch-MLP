@@ -94,17 +94,17 @@ def train(X, y, n_hidden=2, learning_rate=0.02, epochs=20000, seed=0):
 
     return params
 
-start_timer_numpy = time.perf_counter()
+
 if __name__ == "__main__":
 
     X = np.linspace(-2, 2, 100).reshape(-1, 1)  #-2 to 2 with 100 different values
     y = X ** 2
 
+    start_timer_numpy = time.perf_counter()
     params = train(X, y)
+    total_time_numpy_SmalldataMLP = time.perf_counter() - start_timer_numpy
+
     y_pred = forward(X, params)[2]
-
-total_time_numpy_SmalldataMLP = time.perf_counter() - start_timer_numpy
-
 
 
 
